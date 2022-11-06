@@ -1,8 +1,8 @@
-# Inhoudsopgave
-* [🏠Home](https://github.com/Laurens256/tech-track-22-23/wiki)
-* [🔧Installatie](https://github.com/Laurens256/tech-track-22-23/wiki/Installatie)
+# Inhoudsopgave📖
+* [Home](https://github.com/Laurens256/tech-track-22-23/wiki)
+* [Installatie](https://github.com/Laurens256/tech-track-22-23/wiki/Installatie)
 
-## Weekproces
+## Weekproces📝
 * [Week 1](https://github.com/Laurens256/tech-track-22-23/wiki/week-1)
 * [Week 2](https://github.com/Laurens256/tech-track-22-23/wiki/week-2)
 * [Week 3](https://github.com/Laurens256/tech-track-22-23/wiki/week-3)
@@ -10,10 +10,11 @@
 * [Week 5](https://github.com/Laurens256/tech-track-22-23/wiki/week-5)
 * [Week 6](https://github.com/Laurens256/tech-track-22-23/wiki/week-6)
 
-## Colleges
-* [🌐SVG](https://github.com/Laurens256/tech-track-22-23/wiki/svg)
-* [🤓Gastcollege Cas Obdam](https://github.com/Laurens256/tech-track-22-23/wiki/gastcollege-cas-obdam)
+## Colleges👨‍🏫
+* [SVG](https://github.com/Laurens256/tech-track-22-23/wiki/svg)
+* [Gastcollege Cas Obdam](https://github.com/Laurens256/tech-track-22-23/wiki/gastcollege-cas-obdam)
 
-## Research
-* [💭Mogelijke onderwerpen](https://github.com/Laurens256/tech-track-22-23/wiki/mogelijke-onderwerpen)
-* [💡Inspiratie](https://github.com/Laurens256/tech-track-22-23/wiki/inspiratie)
+## Research💡
+* [Mogelijke onderwerpen](https://github.com/Laurens256/tech-track-22-23/wiki/mogelijke-onderwerpen)
+* [Inspiratie](https://github.com/Laurens256/tech-track-22-23/wiki/inspiratie)
+* [Vercel](https://github.com/Laurens256/tech-track-22-23/wiki/vercel)
