@@ -3,5 +3,3 @@ Op maandag zijn we bezig geweest met het opzetten van de basis van ons project. 
 
 ### Woensdag
 Woensdag kregen we een gastcollege van [Cas Obdam](https://nl.linkedin.com/in/cas-obdam-72480169). Cas is een oud- HvA student en is nu data engineer bij [DEPT](https://www.deptagency.com/nl-nl/), een "full-service digital agency". Hij heeft ons onder andere verteld over de workflow, tools en klanten van DEPT. Meer over zijn college is te lezen bij [Gastcollege Cas Obdam](https://github.com/Laurens256/tech-track-22-23/wiki/gastcollege-cas-obdam).
-
-### Vrijdag
