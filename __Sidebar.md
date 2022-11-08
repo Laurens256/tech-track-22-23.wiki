@@ -13,6 +13,7 @@
 ## Colleges👨‍🏫
 * [SVG](https://github.com/Laurens256/tech-track-22-23/wiki/svg)
 * [Gastcollege Cas Obdam](https://github.com/Laurens256/tech-track-22-23/wiki/gastcollege-cas-obdam)
+* [D3](https://github.com/Laurens256/tech-track-22-23/wiki/d3)
 
 ## Research💡
 * [Mogelijke onderwerpen](https://github.com/Laurens256/tech-track-22-23/wiki/mogelijke-onderwerpen)
