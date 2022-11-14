@@ -1,11 +1,13 @@
 Clarify - complexe zaken helder maken, animaties, websites, apps, workshops, videos
+[INTRO O]
 
-Case: Planbureau Leefbaarheid
-Scenario's voor herstel klimaatschade dmv nature based solutions.
-Data uit toekomstmodellen: excel, grafieken. Regionaal en wereldwijd verschillende data.
-Doelgroep: beleidsmakers en leken, lastig om voor 2 doelgroepen te werken.
+Clarify maakt zoals de naam al zegt, complexe zaken helder. Dit doen ze door middel van animaties, websites, apps, workshops, videos of andere methodes die gebruikt kunnen worden om iets uit te leggen.
 
-Workflow:
+### Case
+Wimer licht het werkproces van Clarify toe aan de hand van een case: die van Planbureau Leefbaarheid over het herstellen van klimaatschade door middel van nature based solutions. Voor deze opdracht was de doelgroep zowel de beleidsmakers als leken. Vaak is het lastig om voor 2 doelgroepen te werken omdat data hierdoor minder gericht kan worden overgebracht. Voor deze opdracht heeft Clarify ervoor gekozen om leken als hoofd- doelgroep te nemen omdat een visualisatie voor leken ook begrepen wordt door beleidsmakers maar niet persé andersom.
+
+
+### Workflow
 1. Informatieanalyse: veel lezen, research, gesprekken.
 2. Structuurschema: data en informatie structureren. om de volledige data te begrijpen, wordt er veel met de klant gepraat omdat die de structuur van het project/bedrijf beter kent. Opdracht van de klant wat meer aanscherpen.
 3. Conceptschetsen: veel verschillende ideeën uitwerken.
