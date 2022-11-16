@@ -5,3 +5,5 @@ De oefeningen van deze week gingen over het begrijpen en gebruiken van D3 en het
 
 ### College
 Deze week kregen we een gastcollege van Wimer Hazenberg. Hij is werkzaam bij Clarify als [], Clarify is een bedrijf wat complexe zaken "clarified" door middel van (data)visualisaties. Meer over zijn interessante gastcollege is te lezen bij [Gastcollege Wimer Hazenber](https://github.com/Laurens256/tech-track-22-23/wiki/gastcollege-wimer-hazenberg).
+
+### Bereikt
