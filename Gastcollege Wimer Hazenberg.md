@@ -1,10 +1,10 @@
-Clarify - complexe zaken helder maken, animaties, websites, apps, workshops, videos
-[INTRO O]
-
+Wimer Hazenberg, werkzaam bij [Clarify](https://clarify.nl/) als director interactive, stuurt een team developers en ontwerpers aan om (interactieve) visualisaties te maken.
 Clarify maakt zoals de naam al zegt, complexe zaken helder. Dit doen ze door middel van animaties, websites, apps, workshops, videos of andere methodes die gebruikt kunnen worden om iets uit te leggen.
 
 ### Case
 Wimer licht het werkproces van Clarify toe aan de hand van een case: die van Planbureau Leefbaarheid over het herstellen van klimaatschade door middel van nature based solutions. Voor deze opdracht was de doelgroep zowel de beleidsmakers als leken. Vaak is het lastig om voor 2 doelgroepen te werken omdat data hierdoor minder gericht kan worden overgebracht. Voor deze opdracht heeft Clarify ervoor gekozen om leken als hoofd- doelgroep te nemen omdat een visualisatie voor leken ook begrepen wordt door beleidsmakers maar niet persé andersom.
+
+Het resultaat van deze case kan [hier](https://themasites.pbl.nl/nature-based-solutions/background) gevonden worden.
 
 
 ### Workflow

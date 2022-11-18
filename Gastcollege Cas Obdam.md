@@ -1,6 +1,4 @@
-[intro ding]
-
-NOG NIET AF FF ZIJN BAAN ERBIJ ZETTEN
+Cas Obdam, werkzaam bij [Dept](https://www.deptagency.com/nl-nl/) als data engineer, heeft ons een college gegeven over zijn taken en de workflow bij Dept. Bij Dept wordt er veel met grote datasets gewerkt. In dit college heeft Cas ons verteld over hoe en waarom ze met deze datasets werken.
 
 Cas heeft ons verteld over de grote rol die automatisering speelt wanneer je veel met data werkt. 'Heavier on tech, more dependant on creativity'. Dit komt omdat advertenties niet meer op een geheel publiek worden gericht, maar op meerdere specifieke audiences. Voor deze automatisering worden veel tech tools gebruikt, meer over deze tech tools volgt.
 
@@ -30,16 +28,14 @@ Om een beter inzicht te krijgen in hoe een project eruit kan zien voor Cas en zi
 </div>
 
 ### Tools
-De taal waarin Dept de meeste code schrijft is Python.  
-
-Meest gebruikte tools: Python, SQL(?)
+Meest gebruikte tools: Python, SQL
 * Minder vaak gebruikte tools: Bash, Javascript
-* Extract load transform (ELT), het verplaatsen van data zodat deze gebruikt kan worden bijvoorbeeld vanuit api's, excel sheets, databases etc.
+* Extract load transform (ELT):het verplaatsen van data zodat deze gebruikt kan worden bijvoorbeeld vanuit api's, excel sheets, databases etc.
 * Data warehouse: vrije manier van data dumpen, aanpassen en verplaatsen.
 * Data lake: soort dumpplek voor data, wordt gebruikt voor backups.
 
 Naast deze tools, maakt Dept ook gebruik van machine learning om complexe taken automatisch uit te voeren. De vormen van machine learning die Dept gebruikt zijn als volgt:
-LEG DIT NOG FF UIT
-* Supervised learning: vertel de machine wat wat is
-* Unsupervised learning: laat machine zelf leren wat wat is
-* Reinforcement: te moeilijk om uit te leggen lol
+* Supervised learning
+* Unsupervised learning
+* Reinforcement
+Er is verder niet echt duidelijk uitgelegd wat het verschil is tussen deze vormen van machine learning lol.
