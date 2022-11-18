@@ -8,3 +8,22 @@ Woensdag kregen we een gastcollege van [Cas Obdam](https://nl.linkedin.com/in/ca
 
 ### Bereikt
 Deze week heb ik besloten om voor mijn backend Vercel te gebruiken in plaats van Express. Hier heb ik voor gekozen omdat ik relatief weinig backend code heb en Vercel zich hier erg goed tot leent. Verder heb ik een start gemaakt aan een structuur voor mijn frontend. Dit blijkt nog best veel werk maar ik maak het waarschijnlijk ook een beetje moeilijk voor mezelf door teveel te willen:).
+
+Grootste deel van de Vercel backend:
+```js
+export default async function handler(req, res) {
+  const tokensRaw = (await fetch('https://accounts.spotify.com/api/token', {
+    method: 'POST',
+    body: new URLSearchParams({
+      grant_type: 'authorization_code',
+      code: req.query.code,
+      redirect_uri: api_uri,
+    }).toString(),
+    headers: {
+      'Authorization': 'Basic ' + Buffer.from(`${client_id}:${client_secret}`).toString('base64'),
+      'Content-Type': 'application/x-www-form-urlencoded',
+    }
+  })).json();
+  res.redirect(301, `${redirect_uri}?access_token=${tokens.access_token}`)
+}
+```
