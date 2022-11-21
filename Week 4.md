@@ -11,7 +11,7 @@ Deze week heb ik veel gewerkt aan mijn visualisatie. Aan het einde van de week h
 
 Deze week heb ik ook nog een [coole module](https://www.npmjs.com/package/fast-average-color) toegevoegd die de gemiddelde kleur uit een afbeelding kan halen. Dit gebruik ik om een gradient te maken voor de achtergrond van de playlist header.
 <p align="center">
-	<img src="./img/w4_gradient.gif" alt="gradient van playlist image kleur">
+	<img src="./img/w4_gradient.png" alt="gradient van playlist image kleur">
 </p>
 
 ### Bereikt
