@@ -8,10 +8,10 @@ export default async function handler(req, res) {
   	res.send({data: data});
 }
 ```
-Deze function wordt aangeroepen zodra 
+Deze function wordt aangeroepen zodra de route met de bestandsnaam wordt aangeroepen. Als dit bestand bijvoorbeeld `fetchdata.js` heet, wordt deze function uitgevoerd wanneer er naar `www.voorbeelddomein.nl/fetchdata` genavigeerd wordt. Ook zou er data naar dit endpoint gePOST kunnen worden via `www.voorbeelddomein.nl/api/fetchdata`. Deze endpoint namen en een aantal andere behaviors kunnen worden aangepast in een `vercel.json` bestand.
 
 ### Edge cloud computing
-Een andere dienst die Vercel aanbiedt
+Een andere dienst die Vercel aanbiedt is cloud computing. 
 
 ### Bronnen
 * [Vercel Wiki](https://en.wikipedia.org/wiki/Vercel)

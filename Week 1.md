@@ -9,10 +9,11 @@ Later in de week zijn we wat dieper in gegaan op de huiswerkopdrachten van dinsd
 
 Tijdens de les zijn we nog wat dieper in gegaan op hoe `.map()`, `.filter()` en `.reduce()` gebruikt kunnen worden. Omdat ik van plan ben iets te gaan doen met de Spotify Api, denk ik deze methodes niet superveel nodig te hebben. De data die deze api aanleverd is (denk ik) namelijk best netjes.
 
-Verder heb ik met Robert overlegd welke tools ik mag/kan gebruiken voor het project. Uiteindelijk heb ik besloten om voor de frontend Angular te gebruiken omdat ik hier al ervaring mee heb. ~~Voor de backend gebruik ik NodeJs~~. De reden dat ik een backend nodig heb is omdat de Spotify Api privé is.
-
 ### College
 Deze week hebben we ook een college gekregen over SVG (Scalable Vector Graphics). Omdat we bij deze minor veel gaan werken met SVG, is het belangrijk dat we beter begrijpen hoe deze bestanden in elkaar zitten. Er is eerst uitleg gegeven over hoe de code in een svg precies werkt en hoe we deze code kunnen manipuleren. Daarna zijn we als lesopdracht aan de slag gegaan met het namaken van een willekeurige emoji, puur met code in een svg. We mochten dus geen XD of Illustrator gebruiken (waarmee het veel makkelijker zou zijn). Een uitgebreider verslag over dit college kan je [hier](https://github.com/Laurens256/tech-track-22-23/wiki/svg) vinden.
+
+### Mijn visualisatie
+Deze week heb ik alvast wat geëxperimenteerd met de Spotify api. Voordat ik definitief wil besluiten of ik deze api ga gebruiken wil ik eerst even kijken of het wel mogelijk / een leuk onderwerp is. Eerst gebruikte ik voor deze opzet NodeJs met een Express server en [Handlebars](https://www.npmjs.com/package/handlebars) voor de frontend. Ik kwam er echter al snel achter dat Handlebars voor dit project niet heel praktisch is Na wat overleg met Robert ben ik overgestapt op Angular met Typescript.
 
 ### Bereikt
 Deze week ben ik weer een beetje met Javascript ingekomen en heb ik wat nieuwe dingen geleerd over `.map()` en `.forEach()` loops. Ook heb ik keuzes gemaakt over de tools die ik ga gebruiken voor dit project. Ik gebruik Angular versie `14.1.3` (Typescript `4.7.4`) met Node `14.20.0` en Npm `6.14.17`. Ik gebruik de Gnome terminal om naar Git(hub) te pushen en pullen.
