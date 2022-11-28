@@ -28,3 +28,4 @@ INSERT SVG VISUALISATIE DING
 Verder is het gelukt om mijn project via Vercel online te zetten. Dit ging gelukkig makkelijker dan ik had verwacht. De visualisatie is online te bekijken via: [tech-track-22-23.app.vercel](https://tech-track-22-23.app.vercel). Om in te kunnen loggen, moet de admin (ik) het Spotify account toevoegen via de developer dashboard. Dit is een restrictie van de development mode waarin mijn project zich bevindt.
 
 ### Bereikt
+Deze week heb ik vooral visueel veel vooruitgang gemaakt in mijn visualisatie. In principe staat alle code om mijn visualisatie helemaal af te maken. Ik hoef alleen nog wat van mijn visuals af te maken en de code om deze te implementeren copy-pasten.
