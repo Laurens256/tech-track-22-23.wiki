@@ -18,9 +18,6 @@ Het probleem met deze structuur is dat alle svg's ten opzichte van de `div` cont
 ```
 Op deze manier worden alle child svg's gepositioneerd ten opzichte van de parent svg. Waar nodig kan ook nog een toegevoegd `<g>` worden om svg's te groeperen.
 
-### College
-
-
 ### Mijn visualisatie
 Deze week heb ik besloten (vooralsnog) geen D3 te gebruiken voor mijn visualisatie. In plaats daarvan, gebruik ik gewoon Javascript om svg elementen toe te voegen aan een container.
 INSERT SVG VISUALISATIE DING
