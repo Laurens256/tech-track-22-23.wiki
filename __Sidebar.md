@@ -8,7 +8,6 @@
 * [Week 3](https://github.com/Laurens256/tech-track-22-23/wiki/week-3)
 * [Week 4](https://github.com/Laurens256/tech-track-22-23/wiki/week-4)
 * [Week 5](https://github.com/Laurens256/tech-track-22-23/wiki/week-5)
-* [Week 6](https://github.com/Laurens256/tech-track-22-23/wiki/week-6)
 
 ## Colleges👨‍🏫
 * [SVG](https://github.com/Laurens256/tech-track-22-23/wiki/svg)

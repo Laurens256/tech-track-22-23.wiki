@@ -38,4 +38,4 @@ Naast deze tools, maakt Dept ook gebruik van machine learning om complexe taken 
 * Supervised learning
 * Unsupervised learning
 * Reinforcement
-Er is verder niet echt duidelijk uitgelegd wat het verschil is tussen deze vormen van machine learning lol.
+Er is verder niet echt duidelijk uitgelegd wat het verschil is tussen deze vormen van machine learning.

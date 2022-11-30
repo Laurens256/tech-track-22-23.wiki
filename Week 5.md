@@ -20,7 +20,7 @@ Op deze manier worden alle child svg's gepositioneerd ten opzichte van de parent
 
 ### Mijn visualisatie
 Deze week heb ik besloten (vooralsnog) geen D3 te gebruiken voor mijn visualisatie. In plaats daarvan, gebruik ik gewoon Javascript om svg elementen toe te voegen aan een container.
-INSERT SVG VISUALISATIE DING
+nog doen: INSERT SVG VISUALISATIE DING
 
 Verder is het gelukt om mijn project via Vercel online te zetten. Dit ging gelukkig makkelijker dan ik had verwacht. De visualisatie is online te bekijken via: [tech-track-22-23.app.vercel](https://tech-track-22-23.app.vercel). Om in te kunnen loggen, moet de admin (ik) het Spotify account toevoegen via de developer dashboard. Dit is een restrictie van de development mode waarin mijn project zich bevindt.
 

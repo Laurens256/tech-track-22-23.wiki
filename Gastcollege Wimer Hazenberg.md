@@ -6,8 +6,8 @@ Wimer licht het werkproces van Clarify toe aan de hand van een case: die van Pla
 
 Het resultaat van deze case kan [hier](https://themasites.pbl.nl/nature-based-solutions/background) gevonden worden.
 
-
 ### Workflow
+Hieronder volgt de basisstructuur die een project bij Clarify meestal volgt:
 1. Informatieanalyse: veel lezen, research, gesprekken.
 2. Structuurschema: data en informatie structureren. om de volledige data te begrijpen, wordt er veel met de klant gepraat omdat die de structuur van het project/bedrijf beter kent. Opdracht van de klant wat meer aanscherpen.
 3. Conceptschetsen: veel verschillende ideeën uitwerken.

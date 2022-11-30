@@ -30,7 +30,7 @@ Na het clonen van de repository, kan je je eigen environment variables invullen.
 De waardes van deze variabelen dienen direct na het `=` teken ingevuld te worden, zonder spatie ertussen. Iedere variabele staat op een aparte regel.
 
 ### Installeer de dependencies
-Via de terminal, in de root van de projectfolder: `npm i`
+Via de terminal, in de root van de projectfolder: `npm i` of `npm install`
 
 ### De development server starten
 Via de terminal, in de root van de project folder: `npm run devstart`. Deze command start via Vercel een lokale server op port 3000.
