@@ -1,4 +1,5 @@
-# Welkom op de Discofy wiki van Laurens Duin voor de minor: Information Design - Tech Track.
+# Welkom op de Discofy wiki
+Laurens Duin - Information Design - Tech Track
 <br><br>
 <div align="center">
 	<img src="img/week4_login.svg" alt="achtergrond animatie">
