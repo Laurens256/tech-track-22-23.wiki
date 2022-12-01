@@ -11,14 +11,14 @@ Deze week heb ik veel gewerkt aan mijn visualisatie. Aan het einde van de week h
 
 Deze week heb ik ook nog een [coole module](https://www.npmjs.com/package/fast-average-color) toegevoegd die de gemiddelde kleur uit een afbeelding kan halen. Dit gebruik ik om een gradient te maken voor de achtergrond van de playlist header.
 <p align="center">
-	<img src="./img/w4_gradient.png" alt="gradient van playlist image kleur">
+	<img src="./img/week4_gradient.png" alt="gradient van playlist image kleur">
 </p>
 
 ### Bereikt
 Deze week heb ik veel voortgang gemaakt met mijn eigen visualisatie. Ik heb de structuur opgezet om alle nodige data op te halen en een klein begin gemaakt aan de opzet voor D3.
 
-Hieronder mijn login pagina met als tijdelijke achtergrond een aangepaste versie van de Information Design - Tech Track svg. (Via: [Tech-Track Github](https://github.com/cmda-tt/course-22-23))
+Hieronder mijn login pagina met als tijdelijke achtergrond een aangepaste versie van de Information Design - Tech Track svg. (Via: [Tech-Track Github](https://github.com/cmda-tt/course-22-23)). Ik heb de svg aangepast zodat de kleuren van de svg overeenkomen met de kleuren van mijn visualisatie.
 <br>
 <p align="center">
-	<img src="./img/w4_login-page.gif" alt="schermopname van de login pagina">
+	<img src="./img/week4_login.svg" alt="tijdelijke achtergrond van de login pagina">
 </p>

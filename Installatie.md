@@ -10,8 +10,14 @@
 Het downloaden en lokaal runnen van deze webapplicatie gaat als volgt:
 
 ### Clone deze repository
-* Via de command line met ssh: `$ git clone git@github.com:Laurens256/tech-track-22-23.git`
-* Via de command line met https: `$ git clone https://github.com/Laurens256/tech-track-22-23.git`
+* Via de command line met ssh: 
+```
+$ git clone git@github.com:Laurens256/tech-track-22-23.git
+```
+* Via de command line met https: 
+```
+$ git clone https://github.com/Laurens256/tech-track-22-23.git
+```
 * Via de Github GUI: navigeer naar [de Github repo](https://github.com/Laurens256/tech-track-22-23). Klik de groene 'Clone' knop bovenaan de pagina.
 
 ### Spotify for Developers
