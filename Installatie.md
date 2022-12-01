@@ -21,7 +21,7 @@ $ git clone https://github.com/Laurens256/tech-track-22-23.git
 * Via de Github GUI: navigeer naar [de Github repo](https://github.com/Laurens256/tech-track-22-23). Klik de groene 'Clone' knop bovenaan de pagina.
 
 ### Spotify for Developers
-Om zelf een project te maken met de Spotify api, start je via [Spotify for Developers]() een project. Dit is gratis en vereist niet veel werk. In deze developer portal krijg je ook je environment variables die je in de volgende stap nodig zal hebben.
+Om zelf een project te maken met de Spotify api, start je via [Spotify for Developers](https://developer.spotify.com/dashboard/login) een project. Dit is gratis en vereist niet veel werk. In deze developer portal krijg je ook je environment variables die je in de volgende stap nodig zal hebben.
 
 In deze developer portal voeg je bij de instellingen ook een `redirect url` in. Deze url moet overeen komen met de `API_URI` die we straks bij de environment variables in gaan vullen.
 
